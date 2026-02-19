@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Kuis Verifikasi</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #1f2c3a, #0f1720);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    color: white;
+}
+
+.card {
+    background: #13202c;
+    padding: 30px;
+    border-radius: 15px;
+    width: 90%;
+    max-width: 400px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+    text-align: center;
+}
+
+.logo {
+    font-size: 40px;
+    font-weight: bold;
+    background: linear-gradient(to right, gold, orange);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    margin-bottom: 15px;
+}
+
+h2 {
+    margin: 10px 0;
+}
+
+input {
+    width: 100%;
+    padding: 12px;
+    border-radius: 8px;
+    border: none;
+    margin-top: 10px;
+    font-size: 16px;
+}
+
+button {
+    margin-top: 15px;
+    width: 100%;
+    padding: 12px;
+    border-radius: 8px;
+    border: none;
+    background: orange;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    background: darkorange;
+}
+
+.info {
+    margin-top: 20px;
+    font-size: 14px;
+    opacity: 0.8;
+}
+</style>
+</head>
+
+<body>
+
+<div class="card">
+    <div class="logo">TSB77</div>
+    <h2>Kuis Verifikasi : 1 + 1</h2>
+    <p>Untuk melanjutkan ke Web resmi isi angka 2</p>
+
+    <input type="number" id="jawaban" placeholder="Masukkan jawaban">
+    <button onclick="cekJawaban()">Cek</button>
+
+    <div class="info">12.344 orang telah merasakan sensasinya</div>
+</div>
+
+<script>
+function cekJawaban() {
+    var input = document.getElementById("jawaban").value;
+
+    if (input == "2") {
+        window.location.href = "https://lapak99.com/?referralid=starbet77&utm_medium=social&utm_source=heylink.me#/register";
+    } else {
+        alert("Jawaban salah, coba lagi!");
+    }
+}
+</script>
+
+</body>
+</html>
